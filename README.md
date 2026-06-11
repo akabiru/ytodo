@@ -1,4 +1,4 @@
-# Y.js Collaborative Todo App
+# Y.js Collaborative Todo Apppp
 
 A hands-on learning project for mastering Y.js (Yjs) CRDT technology through building a collaborative todo application. This project demonstrates real-time collaborative editing, conflict resolution, and synchronization patterns using Y.js with React and TypeScript.
 
